@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output & caches
+dist/
+dist-ssr/
+*.tsbuildinfo
+.vite/
+
+# Environment & credentials
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+*.log
